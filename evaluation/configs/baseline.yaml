@@ -1,0 +1,15 @@
+experiment:
+  name: vector_baseline
+
+retrieval:
+  strategy: vector
+  top_k: 5
+  knowledge_graph_enabled: false
+
+corpus:
+  version: "1.0"
+  target_act: companies_act_2063
+
+generation:
+  temperature: 0.0
+  context_token_budget: 4096
