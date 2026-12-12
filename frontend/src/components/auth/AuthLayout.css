@@ -1,0 +1,332 @@
+
+/* =========================
+   Authentication Layout
+   ========================= */
+
+.auth-layout {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    background: var(--color-auth-background);
+}
+
+
+/* =========================
+   Navigation
+   ========================= */
+
+.auth-header {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    z-index: var(--z-navbar);
+}
+
+.auth-header .navbar-container {
+    min-height: calc(var(--auth-header-height) - 24px);
+}
+
+.auth-header .navbar {
+    padding-block: 12px;
+}
+
+
+/* =========================
+   Left Visual Section
+   ========================= */
+
+.auth-visual {
+    position: relative;
+
+    flex: 0 0 var(--auth-visual-width);
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse 70% 60% at 40% 42%,
+            #6A4430 0%,
+            var(--color-auth-surface) 48%,
+            var(--color-auth-background) 90%
+        );
+}
+
+
+/* Image and fading */
+
+.auth-image-wrapper {
+    position: absolute;
+    inset: 0;
+
+    mask-image:
+        linear-gradient(
+            90deg,
+            black 52%,
+            transparent 100%
+        ),
+        linear-gradient(
+            0deg,
+            transparent 0%,
+            black 30%
+        );
+
+    mask-composite: intersect;
+}
+
+.auth-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: 50% 18%;
+
+    transform: scaleX(-1);
+}
+
+.auth-image-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(33, 23, 17, 0.75) 0%,
+        transparent 22%
+    );
+}
+
+
+/* Visual Caption */
+
+.auth-caption {
+    position: absolute;
+
+    left: clamp(24px, 5vw, 72px);
+    right: 32px;
+    bottom: 32px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    color: var(--color-auth-accent);
+}
+
+.auth-caption-line {
+    flex-shrink: 0;
+
+    width: 44px;
+    height: 1px;
+
+    background: var(--color-auth-accent);
+}
+
+.auth-caption p {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 400;
+
+    line-height: 1.3;
+}
+
+
+/* =========================
+   Right Authentication Panel
+   ========================= */
+
+.auth-panel {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-width: 0;
+
+    padding:
+        var(--auth-header-height)
+        clamp(32px, 6.1vw, 88px)
+        0
+        clamp(32px, 3.9vw, 56px);
+
+    background:
+        radial-gradient(
+            ellipse 70% 55% at 85% 20%,
+            var(--color-auth-surface) 0%,
+            var(--color-auth-background) 70%
+        );
+}
+
+.auth-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    flex: 1;
+
+    width: 100%;
+    max-width: var(--auth-form-width);
+
+    margin-inline: auto;
+    padding-block: 16px;
+}
+
+
+/* =========================
+   Footer Overrides
+   ========================= */
+
+.auth-panel .footer {
+    padding-inline: 0;
+}
+
+.auth-panel .footer-container {
+    min-height: 48px;
+
+    color: var(--color-auth-footer);
+    font-size: 12px;
+
+    gap: 12px;
+}
+
+
+/* =========================
+   Tablet Layout
+   ========================= */
+
+@media (max-width: 1000px) {
+
+    .auth-layout {
+        flex-direction: column;
+    }
+
+    .auth-visual {
+        flex: none;
+        width: 100%;
+        min-height: 340px;
+    }
+
+    .auth-image-wrapper {
+        mask-image: linear-gradient(
+            180deg,
+            black 25%,
+            transparent 100%
+        );
+    }
+
+    .auth-image {
+        object-position: 50% 25%;
+    }
+
+    .auth-caption {
+        display: none;
+    }
+
+    .auth-panel {
+        padding: 24px 28px 0;
+    }
+
+    .auth-main {
+        padding-block: 32px 48px;
+    }
+
+    .auth-panel .footer-container {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =========================
+   Mobile Layout
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .auth-visual {
+        min-height: 280px;
+    }
+
+    .auth-header .navbar-container {
+        min-height: 80px;
+    }
+
+    .auth-panel {
+        padding-inline: 20px;
+    }
+
+    .auth-main {
+        padding-top: 0;
+    }
+
+    .auth-panel .footer-container {
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        text-align: center;
+        gap: 8px;
+
+        font-size: 12px;
+    }
+}
+/* Compact desktop authentication layout */
+
+@media (min-width: 1001px) and (max-height: 850px) {
+
+    .auth-layout {
+        --auth-header-height: 76px;
+        --auth-input-height: 36px;
+        --auth-button-height: 44px;
+        --font-size-auth-heading: 50px;
+    }
+
+    .auth-layout .auth-main {
+        padding-block: 12px;
+    }
+
+    .auth-layout .register-form,
+    .auth-layout .login-form {
+        gap: 14px;
+        margin-top: 18px;
+    }
+
+    .auth-layout .register-heading,
+    .auth-layout .login-heading {
+        margin-top: 16px;
+    }
+
+    .auth-layout .register-description,
+    .auth-layout .login-description {
+        margin-top: 12px;
+    }
+
+    .auth-layout .footer-container {
+        min-height: 40px;
+    }
+
+    .auth-layout .auth-caption {
+        bottom: 24px;
+    }
+    .auth-header .navbar-container {
+        padding-block: 6px;
+    }
+
+    .auth-header .navbar-logo {
+        font-size: 30px;
+    }
+
+    .auth-header .navbar-links a {
+        padding-block: 6px;
+    }
+}

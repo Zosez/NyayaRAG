@@ -1,0 +1,115 @@
+
+.login-page {
+    width: 100%;
+}
+
+
+/* Introductory label */
+
+.login-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+
+    color: var(--color-auth-accent);
+}
+
+.login-eyebrow-line {
+    flex-shrink: 0;
+
+    width: 44px;
+    height: 1px;
+
+    background: var(--color-auth-accent);
+}
+
+
+/* Main heading */
+
+.login-heading {
+    margin-top: 18px;
+
+    font-family: var(--font-heading);
+    font-size: var(--font-size-auth-heading);
+    font-weight: 700;
+
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+
+    color: var(--color-auth-text);
+}
+
+.login-heading-line {
+    display: block;
+}
+
+
+/* Instrument Serif */
+
+.login-heading-serif {
+    font-family: var(--font-display);
+    font-size: 1.08em;
+    font-weight: 400;
+    font-style: italic;
+
+    line-height: 0.9;
+    letter-spacing: -0.01em;
+
+    color: var(--color-auth-accent);
+}
+
+
+/* Description */
+
+.login-description {
+    margin-top: 14px;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    color: var(--color-auth-text-secondary);
+}
+
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+
+    .login-heading {
+        font-size: clamp(38px, 6vw, 58px);
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .login-heading {
+        font-size: clamp(32px, 9.5vw, 48px);
+    }
+
+    .login-eyebrow {
+        font-size: 10px;
+        letter-spacing: 0.22em;
+        gap: 12px;
+    }
+
+    .login-eyebrow-line {
+        width: 28px;
+    }
+
+    .login-description {
+        font-size: 15px;
+    }
+}

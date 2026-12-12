@@ -1,0 +1,187 @@
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+    margin-top: 24px;
+}
+
+
+/* Remember me and forgot password */
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+
+/* Remember me checkbox */
+
+.login-remember {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    min-height: 32px;
+
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 400;
+
+    color: var(--color-auth-text-secondary);
+
+    cursor: pointer;
+}
+
+.login-remember input {
+    flex-shrink: 0;
+
+    width: 18px;
+    height: 18px;
+
+    accent-color: var(--color-auth-accent);
+
+    cursor: pointer;
+}
+
+
+/* Forgot password link */
+
+.login-forgot {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 400;
+
+    color: var(--color-auth-accent);
+
+    border-bottom:
+        1px solid rgba(199, 170, 122, 0.45);
+
+    transition:
+        color var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.login-forgot:hover {
+    color: var(--color-auth-text);
+    border-bottom-color: var(--color-auth-text);
+}
+
+
+/* Sign In button */
+
+.login-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+    min-height: var(--auth-button-height);
+
+    margin-top: 4px;
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: var(--radius-full);
+
+    background: var(--color-auth-button);
+    color: var(--color-auth-background);
+
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+.login-submit:hover {
+    background: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.login-submit:active {
+    transform: translateY(0);
+}
+
+.login-submit span {
+    font-size: 22px;
+}
+
+
+/* Validation message */
+
+.login-message {
+    font-size: 14px;
+    text-align: center;
+
+    color: var(--color-auth-accent);
+}
+
+
+/* Registration link */
+
+.login-register {
+    text-align: center;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    color: var(--color-auth-text-secondary);
+}
+
+.login-register a {
+    color: var(--color-auth-accent);
+
+    border-bottom:
+        1px solid rgba(199, 170, 122, 0.45);
+
+    transition:
+        color var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.login-register a:hover {
+    color: var(--color-auth-text);
+    border-bottom-color: var(--color-auth-text);
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .login-form {
+        gap: 24px;
+        margin-top: 28px;
+    }
+
+    .login-remember {
+        font-size: 14px;
+    }
+
+    .login-forgot {
+        font-size: 14px;
+    }
+
+    .login-submit {
+        font-size: 16px;
+    }
+
+    .login-register {
+        font-size: 14px;
+    }
+}
