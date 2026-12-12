@@ -22,6 +22,7 @@
     z-index: var(--z-content);
 
     width: 100%;
+    max-width: 850px;
 }
 
 
@@ -34,6 +35,8 @@
 
     line-height: 0.99;
     letter-spacing: -0.025em;
+
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
 
     color: var(--color-text-primary);
 }
@@ -64,7 +67,7 @@
 /* Supporting description */
 
 .hero-description {
-    max-width: 540px;
+    max-width: 480px;
 
     margin-top: var(--space-6);
 

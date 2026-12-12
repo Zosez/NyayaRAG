@@ -178,13 +178,14 @@
 
     /* Modern Navigation Theme */
 
-    --color-navbar-background: rgba(32, 21, 16, 0.65);
-    --color-navbar-border: rgba(199, 170, 122, 0.18);
+    --color-navbar-background: rgba(32, 21, 16, 0.45);
+
+    --color-navbar-border: rgba(199, 170, 122, 0.22);
 
     --color-nav-active: rgba(199, 170, 122, 0.12);
     --color-nav-hover: rgba(199, 170, 122, 0.08);
 
-    --navbar-blur: 20px;
+    --navbar-blur: 16px;
     --navbar-radius: 16px;
 
     --navbar-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
