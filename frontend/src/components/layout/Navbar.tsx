@@ -67,7 +67,7 @@ export default function Navbar() {
                             Supported Laws
                         </NavLink>
 
-                        {user ? <span>{user.fullName || user.email}</span> : (
+                        {user ? <NavLink to="/app/dashboard" onClick={closeMenu}>Dashboard</NavLink> : (
                             <NavLink to="/login" onClick={closeMenu}>Login</NavLink>
                         )}
 

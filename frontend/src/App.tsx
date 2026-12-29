@@ -7,6 +7,13 @@ import {
 } from "react-router-dom";
 
 
+import DashboardLayout from "./components/layout/DashboardLayout";
+import Profile from "./pages/Profile";
+import Settings from "./pages/Settings";
+import Help from "./pages/Help";
+import Assistant from "./pages/Assistant";
+import Dashboard from "./pages/Dashboard";
+
 // Layouts
 import PublicLayout from "./components/layout/PublicLayout";
 import AuthLayout from "./components/layout/AuthLayout";
@@ -46,6 +53,15 @@ export default function App() {
         <BrowserRouter>
 
             <Routes>
+
+                <Route path="/app" element={<DashboardLayout />}>
+                    <Route path="profile" element={<Profile />} />
+                    <Route path="settings" element={<Settings />} />
+                    <Route path="help" element={<Help />} />
+                    <Route path="assistant" element={<Assistant />} />
+                    <Route path="dashboard" element={<Dashboard />} />
+                    <Route path="*" element={<PlaceholderPage title="Coming soon" />} />
+                </Route>
 
                 {/* Public Pages */}
 

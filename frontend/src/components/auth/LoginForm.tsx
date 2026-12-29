@@ -116,7 +116,7 @@ export default function LoginForm() {
         setBusy(true);
         try {
             await signIn("login", form);
-            navigate("/", { replace: true });
+            navigate("/app/dashboard", { replace: true });
         } catch (error) {
             setMessage(errorMessage(error));
         } finally {

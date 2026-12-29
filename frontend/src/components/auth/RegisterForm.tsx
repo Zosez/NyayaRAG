@@ -130,7 +130,7 @@ export default function RegisterForm() {
         setBusy(true);
         try {
             await signIn("register", form);
-            navigate("/", { replace: true });
+            navigate("/app/dashboard", { replace: true });
         } catch (error) {
             setMessage(errorMessage(error));
         } finally {
