@@ -2,7 +2,8 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
 
-import { Link } from "react-router-dom";
+import { signIn, errorMessage } from "../../api/auth";
+import { Link, useNavigate } from "react-router-dom";
 
 import FormInput from "./FormInput";
 
@@ -107,7 +108,10 @@ export default function RegisterForm() {
     }
 
 
-    function handleSubmit(
+    const navigate = useNavigate();
+    const [busy, setBusy] = useState(false);
+
+    async function handleSubmit(
         event: FormEvent<HTMLFormElement>
     ) {
 
@@ -122,13 +126,16 @@ export default function RegisterForm() {
             return;
         }
 
-        // Temporary frontend validation only.
-        // Django registration will be connected later.
-
-        setMessage(
-            "Form validation successful. " +
-            "Account creation is not connected yet."
-        );
+        if (busy) return;
+        setBusy(true);
+        try {
+            await signIn("register", form);
+            navigate("/", { replace: true });
+        } catch (error) {
+            setMessage(errorMessage(error));
+        } finally {
+            setBusy(false);
+        }
     }
 
 
@@ -279,7 +286,7 @@ export default function RegisterForm() {
 
 
             <button
-                type="submit"
+                type="submit" disabled={busy}
                 className="register-submit"
             >
                 Create Account

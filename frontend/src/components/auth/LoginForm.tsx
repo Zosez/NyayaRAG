@@ -2,7 +2,8 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
 
-import { Link } from "react-router-dom";
+import { signIn, errorMessage } from "../../api/auth";
+import { Link, useNavigate } from "react-router-dom";
 
 import FormInput from "./FormInput";
 
@@ -91,7 +92,10 @@ export default function LoginForm() {
     }
 
 
-    function handleSubmit(
+    const navigate = useNavigate();
+    const [busy, setBusy] = useState(false);
+
+    async function handleSubmit(
         event: FormEvent<HTMLFormElement>
     ) {
 
@@ -108,12 +112,16 @@ export default function LoginForm() {
         }
 
 
-        // Django authentication will be connected later.
-
-        setMessage(
-            "Form validation successful. " +
-            "Authentication is not connected yet."
-        );
+        if (busy) return;
+        setBusy(true);
+        try {
+            await signIn("login", form);
+            navigate("/", { replace: true });
+        } catch (error) {
+            setMessage(errorMessage(error));
+        } finally {
+            setBusy(false);
+        }
     }
 
 
@@ -205,7 +213,7 @@ export default function LoginForm() {
 
 
             <button
-                type="submit"
+                type="submit" disabled={busy}
                 className="login-submit"
             >
 

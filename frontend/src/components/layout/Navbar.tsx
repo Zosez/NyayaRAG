@@ -2,10 +2,24 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import "./Navbar.css";
+import { useUser, signOut } from "../../api/auth";
 
 export default function Navbar() {
 
     const [menuOpen, setMenuOpen] = useState(false);
+
+    const user = useUser();
+    const [failed, setFailed] = useState(false);
+
+    async function logout() {
+        setFailed(false);
+        try {
+            await signOut();
+            closeMenu();
+        } catch {
+            setFailed(true);
+        }
+    }
 
     const closeMenu = () => setMenuOpen(false);
 
@@ -53,19 +67,22 @@ export default function Navbar() {
                             Supported Laws
                         </NavLink>
 
-                        <NavLink to="/login" onClick={closeMenu}>
-                            Login
-                        </NavLink>
+                        {user ? <span>{user.fullName || user.email}</span> : (
+                            <NavLink to="/login" onClick={closeMenu}>Login</NavLink>
+                        )}
 
                     </div>
 
-                    <Link
-                        to="/register"
-                        className="navbar-cta"
-                        onClick={closeMenu}
-                    >
-                        Get Started
-                    </Link>
+                    {failed && <span role="alert">Sign out failed. Try again.</span>}
+                    {user ? (
+                        <button type="button" className="navbar-cta" onClick={logout}>
+                            Sign out
+                        </button>
+                    ) : (
+                        <Link to="/register" className="navbar-cta" onClick={closeMenu}>
+                            Get Started
+                        </Link>
+                    )}
 
                 </nav>
 

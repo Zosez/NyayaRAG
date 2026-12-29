@@ -1,8 +1,10 @@
 
 import { Link } from "react-router-dom";
 import "./HeroSection.css";
+import { useUser } from "../../api/auth";
 
 export default function HeroSection() {
+    const user = useUser();
 
     return (
         <section className="hero">
@@ -40,12 +42,12 @@ export default function HeroSection() {
 
                 <div className="hero-actions">
 
-                    <Link
+                    {!user && (<Link
                         to="/register"
                         className="hero-button hero-button-primary"
                     >
                         Get Started
-                    </Link>
+                    </Link>)}
 
                     <Link
                         to="/laws"
