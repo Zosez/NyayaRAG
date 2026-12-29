@@ -1,0 +1,4913 @@
+[
+  {
+    "sha256": "c4df3f79b31c1cbf90717e5e4969d18bde43f67e2eeab71dfa405f9fadaf8e92",
+    "filename": "15.  श्रम ऐन,_oinkgks.pdf",
+    "page_count": 92,
+    "source": "Nepal Law Commission",
+    "extractor": "pypdf 7.2.0 / Tesseract nep 300dpi auto psm3",
+    "flag_counts": {
+      "Numbers differ": 92,
+      "PDF numbers missing in OCR": 44,
+      "Text differs": 92,
+      "Check symbols": 14
+    },
+    "pages": [
+      {
+        "number": 1,
+        "printed": 1,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "number": 2,
+        "printed": 2,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 3,
+        "printed": 3,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 4,
+        "printed": 4,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 5,
+        "printed": 5,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 6,
+        "printed": 6,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      {
+        "number": 7,
+        "printed": 7,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "7",
+          "9",
+          "3"
+        ]
+      },
+      {
+        "number": 8,
+        "printed": 8,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "8"
+        ]
+      },
+      {
+        "number": 9,
+        "printed": 9,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 10,
+        "printed": 10,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 11,
+        "printed": 11,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 12,
+        "printed": 12,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 13,
+        "printed": 13,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "23"
+        ]
+      },
+      {
+        "number": 14,
+        "printed": 14,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 15,
+        "printed": 15,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "32",
+          "33"
+        ]
+      },
+      {
+        "number": 16,
+        "printed": 16,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 17,
+        "printed": 17,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 18,
+        "printed": 18,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "40"
+        ]
+      },
+      {
+        "number": 19,
+        "printed": 19,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 20,
+        "printed": 20,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 21,
+        "printed": 21,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 22,
+        "printed": 22,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 23,
+        "printed": 23,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "7",
+          "55"
+        ]
+      },
+      {
+        "number": 24,
+        "printed": 24,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 25,
+        "printed": 25,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 26,
+        "printed": 26,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 27,
+        "printed": 27,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 28,
+        "printed": 28,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "28"
+        ]
+      },
+      {
+        "number": 29,
+        "printed": 29,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 30,
+        "printed": 30,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "30"
+        ]
+      },
+      {
+        "number": 31,
+        "printed": 31,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 32,
+        "printed": 32,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "32"
+        ]
+      },
+      {
+        "number": 33,
+        "printed": 33,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "33"
+        ]
+      },
+      {
+        "number": 34,
+        "printed": 34,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 35,
+        "printed": 35,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 36,
+        "printed": 36,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "36"
+        ]
+      },
+      {
+        "number": 37,
+        "printed": 37,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 38,
+        "printed": 38,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 39,
+        "printed": 39,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "39"
+        ]
+      },
+      {
+        "number": 40,
+        "printed": 40,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 41,
+        "printed": 41,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 42,
+        "printed": 42,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "42"
+        ]
+      },
+      {
+        "number": 43,
+        "printed": 43,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "43"
+        ]
+      },
+      {
+        "number": 44,
+        "printed": 44,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "44"
+        ]
+      },
+      {
+        "number": 45,
+        "printed": 45,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "45"
+        ]
+      },
+      {
+        "number": 46,
+        "printed": 46,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "46"
+        ]
+      },
+      {
+        "number": 47,
+        "printed": 47,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 48,
+        "printed": 48,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "48"
+        ]
+      },
+      {
+        "number": 49,
+        "printed": 49,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "49"
+        ]
+      },
+      {
+        "number": 50,
+        "printed": 50,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "50"
+        ]
+      },
+      {
+        "number": 51,
+        "printed": 51,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "51"
+        ]
+      },
+      {
+        "number": 52,
+        "printed": 52,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "52"
+        ]
+      },
+      {
+        "number": 53,
+        "printed": 53,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "53"
+        ]
+      },
+      {
+        "number": 54,
+        "printed": 54,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 55,
+        "printed": 55,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "55"
+        ]
+      },
+      {
+        "number": 56,
+        "printed": 56,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "56"
+        ]
+      },
+      {
+        "number": 57,
+        "printed": 57,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 58,
+        "printed": 58,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "58"
+        ]
+      },
+      {
+        "number": 59,
+        "printed": 59,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 60,
+        "printed": 60,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "60"
+        ]
+      },
+      {
+        "number": 61,
+        "printed": 61,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "61"
+        ]
+      },
+      {
+        "number": 62,
+        "printed": 62,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "62"
+        ]
+      },
+      {
+        "number": 63,
+        "printed": 63,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 64,
+        "printed": 64,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 65,
+        "printed": 65,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "65"
+        ]
+      },
+      {
+        "number": 66,
+        "printed": 66,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "66"
+        ]
+      },
+      {
+        "number": 67,
+        "printed": 67,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 68,
+        "printed": 68,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "68"
+        ]
+      },
+      {
+        "number": 69,
+        "printed": 69,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 70,
+        "printed": 70,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 71,
+        "printed": 71,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "136"
+        ]
+      },
+      {
+        "number": 72,
+        "printed": 72,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 73,
+        "printed": 73,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "73"
+        ]
+      },
+      {
+        "number": 74,
+        "printed": 74,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 75,
+        "printed": 75,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 76,
+        "printed": 76,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 77,
+        "printed": 77,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 78,
+        "printed": 78,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 79,
+        "printed": 79,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 80,
+        "printed": 80,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "157"
+        ]
+      },
+      {
+        "number": 81,
+        "printed": 81,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 82,
+        "printed": 82,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 83,
+        "printed": 83,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "83"
+        ]
+      },
+      {
+        "number": 84,
+        "printed": 84,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "84"
+        ]
+      },
+      {
+        "number": 85,
+        "printed": 85,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "85"
+        ]
+      },
+      {
+        "number": 86,
+        "printed": 86,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "86"
+        ]
+      },
+      {
+        "number": 87,
+        "printed": 87,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "87"
+        ]
+      },
+      {
+        "number": 88,
+        "printed": 88,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "88"
+        ]
+      },
+      {
+        "number": 89,
+        "printed": 89,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 90,
+        "printed": 90,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 91,
+        "printed": 91,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 92,
+        "printed": 92,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      }
+    ]
+  },
+  {
+    "sha256": "c3e733ca4ce5cbeede9b4508370b32361f38e3b5010b7b480a20cef6685831da",
+    "filename": "15.कम्पनी ऐन, २०६३_tjmyk33.pdf",
+    "page_count": 151,
+    "source": "Nepal Law Commission",
+    "extractor": "pypdf 7.2.0 / Tesseract nep 300dpi auto psm3",
+    "flag_counts": {
+      "Numbers differ": 151,
+      "PDF numbers missing in OCR": 63,
+      "Mixed numerals": 1,
+      "Text differs": 151,
+      "Check symbols": 52
+    },
+    "pages": [
+      {
+        "number": 1,
+        "printed": 1,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2063"
+        ]
+      },
+      {
+        "number": 2,
+        "printed": 2,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 3,
+        "printed": 3,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 4,
+        "printed": 4,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 5,
+        "printed": 5,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "5",
+          "3"
+        ]
+      },
+      {
+        "number": 6,
+        "printed": 6,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "6",
+          "2081"
+        ]
+      },
+      {
+        "number": 7,
+        "printed": 7,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "7",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "number": 8,
+        "printed": 8,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "8",
+          "8",
+          "7"
+        ]
+      },
+      {
+        "number": 9,
+        "printed": 9,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "9"
+        ]
+      },
+      {
+        "number": 10,
+        "printed": 10,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 11,
+        "printed": 11,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 12,
+        "printed": 12,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 13,
+        "printed": 13,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 14,
+        "printed": 14,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 15,
+        "printed": 15,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 16,
+        "printed": 16,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "3"
+        ]
+      },
+      {
+        "number": 17,
+        "printed": 17,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 18,
+        "printed": 18,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 19,
+        "printed": 19,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 20,
+        "printed": 20,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 21,
+        "printed": 21,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "23"
+        ]
+      },
+      {
+        "number": 22,
+        "printed": 22,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 23,
+        "printed": 23,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "23"
+        ]
+      },
+      {
+        "number": 24,
+        "printed": 24,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 25,
+        "printed": 25,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 26,
+        "printed": 26,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 27,
+        "printed": 27,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "32"
+        ]
+      },
+      {
+        "number": 28,
+        "printed": 28,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "28",
+          "33"
+        ]
+      },
+      {
+        "number": 29,
+        "printed": 29,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 30,
+        "printed": 30,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 31,
+        "printed": 31,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 32,
+        "printed": 32,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 33,
+        "printed": 33,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "33"
+        ]
+      },
+      {
+        "number": 34,
+        "printed": 34,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 35,
+        "printed": 35,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "35"
+        ]
+      },
+      {
+        "number": 36,
+        "printed": 36,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "36"
+        ]
+      },
+      {
+        "number": 37,
+        "printed": 37,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 38,
+        "printed": 38,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "38"
+        ]
+      },
+      {
+        "number": 39,
+        "printed": 39,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 40,
+        "printed": 40,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "40"
+        ]
+      },
+      {
+        "number": 41,
+        "printed": 41,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 42,
+        "printed": 42,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "42",
+          "55"
+        ]
+      },
+      {
+        "number": 43,
+        "printed": 43,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "43"
+        ]
+      },
+      {
+        "number": 44,
+        "printed": 44,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "44"
+        ]
+      },
+      {
+        "number": 45,
+        "printed": 45,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "45"
+        ]
+      },
+      {
+        "number": 46,
+        "printed": 46,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "46"
+        ]
+      },
+      {
+        "number": 47,
+        "printed": 47,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "47"
+        ]
+      },
+      {
+        "number": 48,
+        "printed": 48,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "48"
+        ]
+      },
+      {
+        "number": 49,
+        "printed": 49,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 50,
+        "printed": 50,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "50"
+        ]
+      },
+      {
+        "number": 51,
+        "printed": 51,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 52,
+        "printed": 52,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "52"
+        ]
+      },
+      {
+        "number": 53,
+        "printed": 53,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "53"
+        ]
+      },
+      {
+        "number": 54,
+        "printed": 54,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "54"
+        ]
+      },
+      {
+        "number": 55,
+        "printed": 55,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "55",
+          "66"
+        ]
+      },
+      {
+        "number": 56,
+        "printed": 56,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "56"
+        ]
+      },
+      {
+        "number": 57,
+        "printed": 57,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "57"
+        ]
+      },
+      {
+        "number": 58,
+        "printed": 58,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "58",
+          "68"
+        ]
+      },
+      {
+        "number": 59,
+        "printed": 59,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 60,
+        "printed": 60,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 61,
+        "printed": 61,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "61"
+        ]
+      },
+      {
+        "number": 62,
+        "printed": 62,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "75"
+        ]
+      },
+      {
+        "number": 63,
+        "printed": 63,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 64,
+        "printed": 64,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 65,
+        "printed": 65,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "65"
+        ]
+      },
+      {
+        "number": 66,
+        "printed": 66,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 67,
+        "printed": 67,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 68,
+        "printed": 68,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "68"
+        ]
+      },
+      {
+        "number": 69,
+        "printed": 69,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 70,
+        "printed": 70,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 71,
+        "printed": 71,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "71"
+        ]
+      },
+      {
+        "number": 72,
+        "printed": 72,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 73,
+        "printed": 73,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "73",
+          "2081"
+        ]
+      },
+      {
+        "number": 74,
+        "printed": 74,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 75,
+        "printed": 75,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 76,
+        "printed": 76,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 77,
+        "printed": 77,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 78,
+        "printed": 78,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "78"
+        ]
+      },
+      {
+        "number": 79,
+        "printed": 79,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 80,
+        "printed": 80,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 81,
+        "printed": 81,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 82,
+        "printed": 82,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "82",
+          "5"
+        ]
+      },
+      {
+        "number": 83,
+        "printed": 83,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "83"
+        ]
+      },
+      {
+        "number": 84,
+        "printed": 84,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "84"
+        ]
+      },
+      {
+        "number": 85,
+        "printed": 85,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "85"
+        ]
+      },
+      {
+        "number": 86,
+        "printed": 86,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "86"
+        ]
+      },
+      {
+        "number": 87,
+        "printed": 87,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "87"
+        ]
+      },
+      {
+        "number": 88,
+        "printed": 88,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 89,
+        "printed": 89,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 90,
+        "printed": 90,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "90"
+        ]
+      },
+      {
+        "number": 91,
+        "printed": 91,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 92,
+        "printed": 92,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 93,
+        "printed": 93,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 94,
+        "printed": 94,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "94"
+        ]
+      },
+      {
+        "number": 95,
+        "printed": 95,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 96,
+        "printed": 96,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 97,
+        "printed": 97,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 98,
+        "printed": 98,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "98"
+        ]
+      },
+      {
+        "number": 99,
+        "printed": 99,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 100,
+        "printed": 100,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "126"
+        ]
+      },
+      {
+        "number": 101,
+        "printed": 101,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 102,
+        "printed": 102,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 103,
+        "printed": 103,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 104,
+        "printed": 104,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 105,
+        "printed": 105,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "105"
+        ]
+      },
+      {
+        "number": 106,
+        "printed": 106,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2081"
+        ]
+      },
+      {
+        "number": 107,
+        "printed": 107,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 108,
+        "printed": 108,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 109,
+        "printed": 109,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 110,
+        "printed": 110,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 111,
+        "printed": 111,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 112,
+        "printed": 112,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 113,
+        "printed": 113,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "113"
+        ]
+      },
+      {
+        "number": 114,
+        "printed": 114,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 115,
+        "printed": 115,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "115"
+        ]
+      },
+      {
+        "number": 116,
+        "printed": 116,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 117,
+        "printed": 117,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "117"
+        ]
+      },
+      {
+        "number": 118,
+        "printed": 118,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 119,
+        "printed": 119,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 120,
+        "printed": 120,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 121,
+        "printed": 121,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 122,
+        "printed": 122,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 123,
+        "printed": 123,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "123"
+        ]
+      },
+      {
+        "number": 124,
+        "printed": 124,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 125,
+        "printed": 125,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "125"
+        ]
+      },
+      {
+        "number": 126,
+        "printed": 126,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 127,
+        "printed": 127,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 128,
+        "printed": 128,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 129,
+        "printed": 129,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 130,
+        "printed": 130,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "130"
+        ]
+      },
+      {
+        "number": 131,
+        "printed": 131,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "131"
+        ]
+      },
+      {
+        "number": 132,
+        "printed": 132,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 133,
+        "printed": 133,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "133"
+        ]
+      },
+      {
+        "number": 134,
+        "printed": 134,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 135,
+        "printed": 135,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "135"
+        ]
+      },
+      {
+        "number": 136,
+        "printed": 136,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "136"
+        ]
+      },
+      {
+        "number": 137,
+        "printed": 137,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 138,
+        "printed": 138,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 139,
+        "printed": 139,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 140,
+        "printed": 140,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 141,
+        "printed": 141,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 142,
+        "printed": 142,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 143,
+        "printed": 143,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 144,
+        "printed": 144,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 145,
+        "printed": 145,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 146,
+        "printed": 146,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 147,
+        "printed": 147,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 148,
+        "printed": 148,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 149,
+        "printed": 149,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 150,
+        "printed": 150,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 151,
+        "printed": 151,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "151"
+        ]
+      }
+    ]
+  },
+  {
+    "sha256": "276daf507ae1f76384ea3028b038dc3d3c41996ad9581062036fe1d7732b2a47",
+    "filename": "3. आयकर ऐन, २०५८_aevruby.pdf",
+    "page_count": 162,
+    "source": "Nepal Law Commission",
+    "extractor": "pypdf 7.2.0 / Tesseract nep 300dpi auto psm3",
+    "flag_counts": {
+      "Numbers differ": 162,
+      "PDF numbers missing in OCR": 111,
+      "Check symbols": 132,
+      "Mixed numerals": 47,
+      "Text differs": 162
+    },
+    "pages": [
+      {
+        "number": 1,
+        "printed": 1,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2058",
+          "2066"
+        ]
+      },
+      {
+        "number": 2,
+        "printed": 2,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2",
+          "2"
+        ]
+      },
+      {
+        "number": 3,
+        "printed": 3,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 4,
+        "printed": 4,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "4",
+          "2"
+        ]
+      },
+      {
+        "number": 5,
+        "printed": 5,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "5",
+          "2078"
+        ]
+      },
+      {
+        "number": 6,
+        "printed": 6,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "6"
+        ]
+      },
+      {
+        "number": 7,
+        "printed": 7,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "7"
+        ]
+      },
+      {
+        "number": 8,
+        "printed": 8,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 9,
+        "printed": 9,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "9"
+        ]
+      },
+      {
+        "number": 10,
+        "printed": 10,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 11,
+        "printed": 11,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 12,
+        "printed": 12,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 13,
+        "printed": 13,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "13"
+        ]
+      },
+      {
+        "number": 14,
+        "printed": 14,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 15,
+        "printed": 15,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "33",
+          "33"
+        ]
+      },
+      {
+        "number": 16,
+        "printed": 16,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "33"
+        ]
+      },
+      {
+        "number": 17,
+        "printed": 17,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 18,
+        "printed": 18,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "2078"
+        ]
+      },
+      {
+        "number": 19,
+        "printed": 19,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "6",
+          "88",
+          "88",
+          "12",
+          "2075",
+          "2078"
+        ]
+      },
+      {
+        "number": 20,
+        "printed": 20,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "54"
+        ]
+      },
+      {
+        "number": 21,
+        "printed": 21,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "8"
+        ]
+      },
+      {
+        "number": 22,
+        "printed": 22,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 23,
+        "printed": 23,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "23"
+        ]
+      },
+      {
+        "number": 24,
+        "printed": 24,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 25,
+        "printed": 25,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "2078"
+        ]
+      },
+      {
+        "number": 26,
+        "printed": 26,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "26",
+          "3"
+        ]
+      },
+      {
+        "number": 27,
+        "printed": 27,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "2078"
+        ]
+      },
+      {
+        "number": 28,
+        "printed": 28,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "28",
+          "3",
+          "2078"
+        ]
+      },
+      {
+        "number": 29,
+        "printed": 29,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 30,
+        "printed": 30,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "2078"
+        ]
+      },
+      {
+        "number": 31,
+        "printed": 31,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "3",
+          "3"
+        ]
+      },
+      {
+        "number": 32,
+        "printed": 32,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "32",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "2078"
+        ]
+      },
+      {
+        "number": 33,
+        "printed": 33,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "33",
+          "3",
+          "3",
+          "3"
+        ]
+      },
+      {
+        "number": 34,
+        "printed": 34,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "11",
+          "11",
+          "11"
+        ]
+      },
+      {
+        "number": 35,
+        "printed": 35,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "35",
+          "12",
+          "12",
+          "12",
+          "2078"
+        ]
+      },
+      {
+        "number": 36,
+        "printed": 36,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "36",
+          "12"
+        ]
+      },
+      {
+        "number": 37,
+        "printed": 37,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "15"
+        ]
+      },
+      {
+        "number": 38,
+        "printed": 38,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "38"
+        ]
+      },
+      {
+        "number": 39,
+        "printed": 39,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "39"
+        ]
+      },
+      {
+        "number": 40,
+        "printed": 40,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 41,
+        "printed": 41,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 42,
+        "printed": 42,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "42"
+        ]
+      },
+      {
+        "number": 43,
+        "printed": 43,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "43"
+        ]
+      },
+      {
+        "number": 44,
+        "printed": 44,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "44",
+          "2"
+        ]
+      },
+      {
+        "number": 45,
+        "printed": 45,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "45"
+        ]
+      },
+      {
+        "number": 46,
+        "printed": 46,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "46",
+          "2"
+        ]
+      },
+      {
+        "number": 47,
+        "printed": 47,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 48,
+        "printed": 48,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "48",
+          "23"
+        ]
+      },
+      {
+        "number": 49,
+        "printed": 49,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "49"
+        ]
+      },
+      {
+        "number": 50,
+        "printed": 50,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "50"
+        ]
+      },
+      {
+        "number": 51,
+        "printed": 51,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "51",
+          "29"
+        ]
+      },
+      {
+        "number": 52,
+        "printed": 52,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "32"
+        ]
+      },
+      {
+        "number": 53,
+        "printed": 53,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "53"
+        ]
+      },
+      {
+        "number": 54,
+        "printed": 54,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "54",
+          "33"
+        ]
+      },
+      {
+        "number": 55,
+        "printed": 55,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "55",
+          "33",
+          "33"
+        ]
+      },
+      {
+        "number": 56,
+        "printed": 56,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "56",
+          "8"
+        ]
+      },
+      {
+        "number": 57,
+        "printed": 57,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "57",
+          "8"
+        ]
+      },
+      {
+        "number": 58,
+        "printed": 58,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "58"
+        ]
+      },
+      {
+        "number": 59,
+        "printed": 59,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 60,
+        "printed": 60,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 61,
+        "printed": 61,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 62,
+        "printed": 62,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "62"
+        ]
+      },
+      {
+        "number": 63,
+        "printed": 63,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 64,
+        "printed": 64,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 65,
+        "printed": 65,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "65"
+        ]
+      },
+      {
+        "number": 66,
+        "printed": 66,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "66"
+        ]
+      },
+      {
+        "number": 67,
+        "printed": 67,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 68,
+        "printed": 68,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "68"
+        ]
+      },
+      {
+        "number": 69,
+        "printed": 69,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 70,
+        "printed": 70,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 71,
+        "printed": 71,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "71"
+        ]
+      },
+      {
+        "number": 72,
+        "printed": 72,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "4"
+        ]
+      },
+      {
+        "number": 73,
+        "printed": 73,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "73"
+        ]
+      },
+      {
+        "number": 74,
+        "printed": 74,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 75,
+        "printed": 75,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 76,
+        "printed": 76,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 77,
+        "printed": 77,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2"
+        ]
+      },
+      {
+        "number": 78,
+        "printed": 78,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "4"
+        ]
+      },
+      {
+        "number": 79,
+        "printed": 79,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 80,
+        "printed": 80,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 81,
+        "printed": 81,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 82,
+        "printed": 82,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "82",
+          "66"
+        ]
+      },
+      {
+        "number": 83,
+        "printed": 83,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "83"
+        ]
+      },
+      {
+        "number": 84,
+        "printed": 84,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "84"
+        ]
+      },
+      {
+        "number": 85,
+        "printed": 85,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "85"
+        ]
+      },
+      {
+        "number": 86,
+        "printed": 86,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "86"
+        ]
+      },
+      {
+        "number": 87,
+        "printed": 87,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "87"
+        ]
+      },
+      {
+        "number": 88,
+        "printed": 88,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "88"
+        ]
+      },
+      {
+        "number": 89,
+        "printed": 89,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 90,
+        "printed": 90,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 91,
+        "printed": 91,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 92,
+        "printed": 92,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "75"
+        ]
+      },
+      {
+        "number": 93,
+        "printed": 93,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "93",
+          "2078"
+        ]
+      },
+      {
+        "number": 94,
+        "printed": 94,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 95,
+        "printed": 95,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "78"
+        ]
+      },
+      {
+        "number": 96,
+        "printed": 96,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 97,
+        "printed": 97,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "81"
+        ]
+      },
+      {
+        "number": 98,
+        "printed": 98,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "98"
+        ]
+      },
+      {
+        "number": 99,
+        "printed": 99,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "82"
+        ]
+      },
+      {
+        "number": 100,
+        "printed": 100,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 101,
+        "printed": 101,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 102,
+        "printed": 102,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 103,
+        "printed": 103,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "103",
+          "5"
+        ]
+      },
+      {
+        "number": 104,
+        "printed": 104,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2078"
+        ]
+      },
+      {
+        "number": 105,
+        "printed": 105,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "88"
+        ]
+      },
+      {
+        "number": 106,
+        "printed": 106,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 107,
+        "printed": 107,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "88",
+          "88",
+          "2078"
+        ]
+      },
+      {
+        "number": 108,
+        "printed": 108,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "88",
+          "88",
+          "88",
+          "88"
+        ]
+      },
+      {
+        "number": 109,
+        "printed": 109,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "88",
+          "88"
+        ]
+      },
+      {
+        "number": 110,
+        "printed": 110,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "88",
+          "88"
+        ]
+      },
+      {
+        "number": 111,
+        "printed": 111,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "88",
+          "88"
+        ]
+      },
+      {
+        "number": 112,
+        "printed": 112,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 113,
+        "printed": 113,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "113",
+          "2"
+        ]
+      },
+      {
+        "number": 114,
+        "printed": 114,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 115,
+        "printed": 115,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "95"
+        ]
+      },
+      {
+        "number": 116,
+        "printed": 116,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 117,
+        "printed": 117,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 118,
+        "printed": 118,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 119,
+        "printed": 119,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 120,
+        "printed": 120,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2",
+          "3",
+          "3",
+          "3",
+          "4",
+          "4"
+        ]
+      },
+      {
+        "number": 121,
+        "printed": 121,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "97"
+        ]
+      },
+      {
+        "number": 122,
+        "printed": 122,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 123,
+        "printed": 123,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "123"
+        ]
+      },
+      {
+        "number": 124,
+        "printed": 124,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 125,
+        "printed": 125,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "101"
+        ]
+      },
+      {
+        "number": 126,
+        "printed": 126,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 127,
+        "printed": 127,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 128,
+        "printed": 128,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 129,
+        "printed": 129,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "106"
+        ]
+      },
+      {
+        "number": 130,
+        "printed": 130,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "130"
+        ]
+      },
+      {
+        "number": 131,
+        "printed": 131,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "131"
+        ]
+      },
+      {
+        "number": 132,
+        "printed": 132,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 133,
+        "printed": 133,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "133",
+          "110",
+          "110",
+          "110",
+          "3"
+        ]
+      },
+      {
+        "number": 134,
+        "printed": 134,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "134",
+          "8"
+        ]
+      },
+      {
+        "number": 135,
+        "printed": 135,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "135"
+        ]
+      },
+      {
+        "number": 136,
+        "printed": 136,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "136"
+        ]
+      },
+      {
+        "number": 137,
+        "printed": 137,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "137",
+          "2078"
+        ]
+      },
+      {
+        "number": 138,
+        "printed": 138,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "138"
+        ]
+      },
+      {
+        "number": 139,
+        "printed": 139,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "139",
+          "3",
+          "118"
+        ]
+      },
+      {
+        "number": 140,
+        "printed": 140,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "94"
+        ]
+      },
+      {
+        "number": 141,
+        "printed": 141,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "4",
+          "119"
+        ]
+      },
+      {
+        "number": 142,
+        "printed": 142,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 143,
+        "printed": 143,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "143"
+        ]
+      },
+      {
+        "number": 144,
+        "printed": 144,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "126"
+        ]
+      },
+      {
+        "number": 145,
+        "printed": 145,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 146,
+        "printed": 146,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "136"
+        ]
+      },
+      {
+        "number": 147,
+        "printed": 147,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 148,
+        "printed": 148,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 149,
+        "printed": 149,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 150,
+        "printed": 150,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "150",
+          "2"
+        ]
+      },
+      {
+        "number": 151,
+        "printed": 151,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 152,
+        "printed": 152,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 153,
+        "printed": 153,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "153",
+          "9"
+        ]
+      },
+      {
+        "number": 154,
+        "printed": 154,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "154",
+          "500",
+          "500",
+          "500"
+        ]
+      },
+      {
+        "number": 155,
+        "printed": 155,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2078"
+        ]
+      },
+      {
+        "number": 156,
+        "printed": 156,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2"
+        ]
+      },
+      {
+        "number": 157,
+        "printed": 157,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "3",
+          "5"
+        ]
+      },
+      {
+        "number": 158,
+        "printed": 158,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2"
+        ]
+      },
+      {
+        "number": 159,
+        "printed": 159,
+        "flags": [
+          "Numbers differ",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 160,
+        "printed": 160,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3",
+          "3"
+        ]
+      },
+      {
+        "number": 161,
+        "printed": 161,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Check symbols",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2",
+          "3",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "number": 162,
+        "printed": 162,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      }
+    ]
+  },
+  {
+    "sha256": "ca8995210382d1df45349d8b3ac06ff2a96f0a326d56d887f20f283518243c9c",
+    "filename": "विद्युतीय व्यापारको सम्बन्धमा व्यवस्था गर्न बनेको विधेयक.pdf",
+    "page_count": 17,
+    "source": "Nepal Law Commission",
+    "extractor": "pypdf 7.2.0 / Tesseract nep 300dpi auto psm3",
+    "flag_counts": {
+      "Numbers differ": 17,
+      "Mixed numerals": 2,
+      "Text differs": 17,
+      "PDF numbers missing in OCR": 11
+    },
+    "pages": [
+      {
+        "number": 1,
+        "printed": 1,
+        "flags": [
+          "Numbers differ",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 2,
+        "printed": 2,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "2"
+        ]
+      },
+      {
+        "number": 3,
+        "printed": 3,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "3"
+        ]
+      },
+      {
+        "number": 4,
+        "printed": 4,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "5"
+        ]
+      },
+      {
+        "number": 5,
+        "printed": 5,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "5",
+          "6"
+        ]
+      },
+      {
+        "number": 6,
+        "printed": 6,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "7",
+          "8"
+        ]
+      },
+      {
+        "number": 7,
+        "printed": 7,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "7",
+          "9"
+        ]
+      },
+      {
+        "number": 8,
+        "printed": 8,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "8"
+        ]
+      },
+      {
+        "number": 9,
+        "printed": 9,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "9"
+        ]
+      },
+      {
+        "number": 10,
+        "printed": 10,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "15"
+        ]
+      },
+      {
+        "number": 11,
+        "printed": 11,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 12,
+        "printed": 12,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 13,
+        "printed": 13,
+        "flags": [
+          "Numbers differ",
+          "Mixed numerals",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 14,
+        "printed": 14,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "22",
+          "23"
+        ]
+      },
+      {
+        "number": 15,
+        "printed": 15,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      },
+      {
+        "number": 16,
+        "printed": 16,
+        "flags": [
+          "Numbers differ",
+          "PDF numbers missing in OCR",
+          "Text differs"
+        ],
+        "missing_number_tokens": [
+          "32",
+          "33"
+        ]
+      },
+      {
+        "number": 17,
+        "printed": 17,
+        "flags": [
+          "Numbers differ",
+          "Text differs"
+        ],
+        "missing_number_tokens": []
+      }
+    ]
+  }
+]

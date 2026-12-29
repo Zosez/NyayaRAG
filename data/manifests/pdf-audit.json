@@ -1,0 +1,188 @@
+{
+  "source_reported_by_project_owner": "Nepal Law Commission",
+  "source_urls_verified": false,
+  "extractor": "pypdf 7.2.0",
+  "documents": [
+    {
+      "file": "15.  श्रम ऐन,_oinkgks.pdf",
+      "sha256": "c4df3f79b31c1cbf90717e5e4969d18bde43f67e2eeab71dfa405f9fadaf8e92",
+      "bytes": 1726028,
+      "pages": 92,
+      "title_candidate": "श्रम ऐन, २०७४",
+      "fonts_by_ToUnicode": {
+        "True": [
+          "/Symbol",
+          "/Times New Roman",
+          "Calibri",
+          "Kalimati",
+          "Kokila",
+          "Mangal"
+        ],
+        "False": [
+          "/Arial",
+          "/Times New Roman",
+          "Calibri",
+          "Calibri,Bold",
+          "FONTASY_ HIMALI_ TT",
+          "Kalimati",
+          "Mangal"
+        ]
+      },
+      "low_text_pages": [],
+      "printed_number_unconfirmed": [],
+      "counts": {
+        "devanagari_letters": 71850,
+        "private_use": 29,
+        "replacement": 0,
+        "mixed_digits": 0,
+        "chapter": 27,
+        "section_candidate": 187,
+        "subsection": 378,
+        "clause": 270,
+        "schedule": 0,
+        "reference": 42,
+        "amendment": 22
+      }
+    },
+    {
+      "file": "15.कम्पनी ऐन, २०६३_tjmyk33.pdf",
+      "sha256": "c3e733ca4ce5cbeede9b4508370b32361f38e3b5010b7b480a20cef6685831da",
+      "bytes": 3002547,
+      "pages": 151,
+      "title_candidate": "कम्पनी ऐन, २०६३",
+      "fonts_by_ToUnicode": {
+        "True": [
+          "/Arial",
+          "/Symbol",
+          "/Times New Roman",
+          "Calibri",
+          "Kalimati",
+          "Mangal",
+          "Wingdings",
+          "Wingdings 2",
+          "Wingdings 3"
+        ],
+        "False": [
+          "/Arial",
+          "/Times New Roman",
+          "Calibri",
+          "Calibri,Bold",
+          "FONTASY_ HIMALI_ TT",
+          "Kalimati",
+          "Kokila",
+          "Mangal",
+          "Preeti"
+        ]
+      },
+      "low_text_pages": [],
+      "printed_number_unconfirmed": [],
+      "counts": {
+        "devanagari_letters": 116542,
+        "private_use": 139,
+        "replacement": 0,
+        "mixed_digits": 4,
+        "chapter": 23,
+        "section_candidate": 190,
+        "subsection": 563,
+        "clause": 407,
+        "schedule": 0,
+        "reference": 101,
+        "amendment": 107
+      }
+    },
+    {
+      "file": "3. आयकर ऐन, २०५८_aevruby.pdf",
+      "sha256": "276daf507ae1f76384ea3028b038dc3d3c41996ad9581062036fe1d7732b2a47",
+      "bytes": 2908660,
+      "pages": 162,
+      "title_candidate": "आयकर ऐन, २०५८",
+      "fonts_by_ToUnicode": {
+        "True": [
+          "/ArialMT",
+          "/SymbolMT",
+          "/TimesNewRomanPS-BoldMT",
+          "/TimesNewRomanPSMT",
+          "Batang",
+          "Calibri",
+          "Calibri-Bold",
+          "Cambria",
+          "Kalimati",
+          "MalgunGothic",
+          "Mangal",
+          "Preeti",
+          "Wingdings-Regular",
+          "Wingdings2",
+          "Wingdings3"
+        ],
+        "False": [
+          "/ArialMT",
+          "/TimesNewRomanPSMT",
+          "Calibri",
+          "Calibri-Bold",
+          "FontasyHimali",
+          "Himalli",
+          "Kalimati",
+          "Kokila",
+          "MalgunGothic",
+          "Mangal",
+          "Mangal-Bold",
+          "Preeti"
+        ]
+      },
+      "low_text_pages": [],
+      "printed_number_unconfirmed": [],
+      "counts": {
+        "devanagari_letters": 123055,
+        "private_use": 678,
+        "replacement": 0,
+        "mixed_digits": 105,
+        "chapter": 25,
+        "section_candidate": 159,
+        "subsection": 505,
+        "clause": 425,
+        "schedule": 37,
+        "reference": 345,
+        "amendment": 48
+      }
+    },
+    {
+      "file": "विद्युतीय व्यापारको सम्बन्धमा व्यवस्था गर्न बनेको विधेयक.pdf",
+      "sha256": "ca8995210382d1df45349d8b3ac06ff2a96f0a326d56d887f20f283518243c9c",
+      "bytes": 734700,
+      "pages": 17,
+      "title_candidate": "विद्युतीय व्यापार (इ-कमर्स) ऐन, २०८1",
+      "fonts_by_ToUnicode": {
+        "True": [
+          "/Arial",
+          "/Times New Roman",
+          "Kalimati",
+          "Mangal"
+        ],
+        "False": [
+          "/Arial",
+          "/Arial,Bold",
+          "/Times New Roman",
+          "Calibri",
+          "Cambria,Bold",
+          "Kalimati",
+          "Mangal,Bold"
+        ]
+      },
+      "low_text_pages": [],
+      "printed_number_unconfirmed": [],
+      "counts": {
+        "devanagari_letters": 13718,
+        "private_use": 0,
+        "replacement": 0,
+        "mixed_digits": 3,
+        "chapter": 5,
+        "section_candidate": 39,
+        "subsection": 50,
+        "clause": 67,
+        "schedule": 0,
+        "reference": 24,
+        "amendment": 0
+      }
+    }
+  ]
+}

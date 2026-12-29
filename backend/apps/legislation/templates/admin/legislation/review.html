@@ -1,0 +1,117 @@
+{% extends "admin/base_site.html" %}
+{% block extrastyle %}{{ block.super }}
+<style>
+.review-grid {display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0}
+.review-grid>* {min-width:0}
+.paper {position:sticky;top:8px;align-self:start}
+.paper div {max-height:80vh;overflow:auto;border:1px solid var(--hairline-color)}
+.paper img {display:block;width:100%}
+.paper input:checked~div img {width:auto;max-width:none}
+.review-grid textarea,.review-grid pre,.review-grid td {
+  font:17px/1.75 "Noto Sans Devanagari",Mangal,sans-serif;
+  white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal
+}
+.review-grid textarea {width:100%;height:42vh;box-sizing:border-box;padding:12px}
+.review-grid pre {max-height:40vh;overflow:auto;padding:10px}
+.review-grid table {table-layout:fixed;width:100%}
+.review-grid details {border:1px solid var(--hairline-color);margin:10px 0}
+.review-grid summary {cursor:pointer;padding:12px;background:var(--darkened-bg);font-weight:600}
+.review-grid button {margin:6px 2px}
+.review-grid mark {background:#f8dfaa;color:#482600}
+.review-grid .changes {max-height:38vh;overflow:auto}
+@media(max-width:900px){.review-grid{display:block}.paper{position:static}.paper div{max-height:52vh}}
+</style>
+{% endblock %}
+{% block content %}
+<nav>
+<a href="{% url 'admin:legislation_legalpage_changelist' %}">All pages</a> ·
+{% if previous %}<a href="{% url 'admin:legislation_legalpage_change' previous.pk %}">Previous</a> · {% endif %}
+PDF page {{ page.number }} of {{ page.edition.page_count }} · Printed {{ page.printed|default:"unconfirmed" }}
+{% if following %} · <a href="{% url 'admin:legislation_legalpage_change' following.pk %}">Next</a>{% endif %}
+</nav>
+<p><strong>{{ page.get_status_display }}</strong> · Revision {{ page.revision }} · {{ page.flags|join:" · " }}</p>
+<div class="review-grid">
+<section class="paper">
+  <h2>Original page</h2>
+  <input id="zoom" type="checkbox"> <label for="zoom">Full size</label> ·
+  <a href="{% url 'admin:legislation_page_image' page.pk %}" target="_blank" rel="noopener">Open image separately</a>
+  <div><img src="{% url 'admin:legislation_page_image' page.pk %}" alt="Page unavailable. Do not approve."></div>
+  <p>{{ page.edition.source }} · {{ page.edition.extractor }}</p>
+  <code style="overflow-wrap:anywhere">{{ page.edition.sha256 }}</code>
+</section>
+<section>
+  <h2>Review transcription</h2>
+  <p>Compare every line with the image, including dates, clause labels, negations, tables, amendment marks and notes. Both text versions can be wrong.</p>
+  {% if missing %}<p><strong>PDF number tokens missing or less frequent in OCR</strong> <mark>{{ missing|join:", " }}</mark>. Check these against the page. Digits are shown in 0–9 for comparison only.</p>{% endif %}
+  {% if page.correction %}
+  {% if page.correction.warnings %}<p><mark>Check unusual font marks against the image. Glyph IDs and counts: {{ page.correction.warnings }}</mark></p>{% endif %}
+  <details><summary>Reconstructed text · machine draft {{ page.correction.revision }}</summary><pre id="glyph-source" lang="ne">{{ page.correction.text }}</pre></details>
+  {% endif %}
+  <details><summary>PDF text</summary><pre id="pdf-source" lang="ne">{{ page.original }}</pre></details>
+  <details><summary>Nepali OCR</summary><pre id="ocr-source" lang="ne">{{ page.ocr }}</pre></details>
+  <details><summary>Different passages ({{ changes|length }})</summary>
+   <div class="changes"><p>Only differing tokens are shown. Spacing and alignment are approximate.</p><table><thead><tr><th>PDF text</th><th>OCR</th></tr></thead><tbody lang="ne">
+   {% for op,a,b in changes %}<tr><td><mark>{{ a }}</mark></td><td><mark>{{ b }}</mark></td></tr>{% endfor %}
+   </tbody></table></div>
+  </details>
+  <form method="post" id="review">
+    {% csrf_token %}
+    <input type="hidden" name="revision" value="{{ revision }}">
+    <label for="draft"><strong>Page transcription draft</strong></label>
+    {% if editable %}
+    <div>
+      {% if page.correction %}<button type="button" class="button" data-source="glyph-source">Use reconstructed text</button>{% endif %}
+      {% if page.ocr %}<button type="button" class="button" data-source="ocr-source">Use Nepali OCR</button>{% endif %}
+      <button type="button" class="button" data-source="pdf-source">Use PDF text</button>
+      <button type="button" class="button" data-source="saved">Undo source switch</button>
+    </div>
+    <p id="draft-source" aria-live="polite">{% if page.correction and draft == page.correction.text %}Reconstructed from PDF glyphs. Check against the original image.{% elif draft == page.original %}Starting from PDF text. Check for extraction errors.{% elif draft == page.ocr %}Starting from Nepali OCR. Check for recognition errors.{% else %}Edited transcription{% endif %}</p>
+    {% endif %}
+    <textarea lang="ne" id="draft" name="draft" required spellcheck="false" {% if not editable %}readonly{% endif %}>{{ draft }}</textarea>
+    {% if editable %}
+    <p><label><input type="checkbox" name="confirm" value="yes"> I compared this entire transcription with the original page.</label></p>
+    <button class="button" name="action" value="draft">Save draft</button>
+    <button class="button" name="action" value="checked">Submit for independent check</button>
+    {% if page.status == "checked" and page.checked_by_id != user.pk %}
+    <button class="button default" name="action" value="verified">Verify unchanged text</button>
+    {% endif %}
+    <p>Saving a draft reopens the page. Verification requires a second staff reviewer.</p>
+    {% endif %}
+  </form>
+  {% for item in reviews %}<details><summary>Revision {{ item.revision }} · {{ item.get_status_display }} · {{ item.reviewer }} · {{ item.created }}</summary><pre lang="ne">{{ item.text }}</pre></details>{% endfor %}
+</section>
+</div>
+<script>
+const editor = document.getElementById("draft");
+let dirty = false;
+const note = document.getElementById("draft-source");
+const confirmation = document.querySelector("#review input[name=confirm]");
+let previous = null;
+const undo = document.querySelector("#review [data-source=saved]");
+if (undo) undo.disabled = true;
+editor.addEventListener("input", () => {
+    dirty = true;
+    if (confirmation) confirmation.checked = false;
+    if (note) note.textContent = "Unsaved edits";
+});
+document.querySelectorAll("#review [data-source]").forEach(button => {
+    button.addEventListener("click", () => {
+        const source = button.dataset.source;
+        const value = source === "saved" ? previous : document.getElementById(source).textContent;
+        if (value === null || value === editor.value) return;
+        if (dirty && !window.confirm("Replace your unsaved text in the editor?")) return;
+        previous = editor.value;
+        undo.disabled = false;
+        editor.value = value;
+        editor.dispatchEvent(new Event("input"));
+        note.textContent = button.textContent + " — unsaved. Check the entire page before submitting.";
+        editor.focus();
+        editor.scrollTop = 0;
+    });
+});
+document.getElementById("review").addEventListener("submit", () => { dirty = false; });
+window.addEventListener("beforeunload", event => {
+    if (dirty) { event.preventDefault(); event.returnValue = true; }
+});
+</script>
+{% endblock %}
